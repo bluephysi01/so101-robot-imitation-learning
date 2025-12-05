@@ -35,6 +35,10 @@
 - **에피소드 수가 많을수록(특히 test_28), 학습 안정성이 증가**  
 - **top_middle 카메라는 전반적 시야 확보에 항상 유효**
 
+![Dataset test_29](assets/test_29.png)
+![Dataset test_28](assets/test_28.png)
+![Dataset test_27](assets/test_27.png)
+![Dataset test_26](assets/test_26.png)
 ---
 
 # 2️⃣ Model Training Summary
@@ -158,7 +162,9 @@ side_right는 경로 안정성 향상에 도움을 줌.
 
 6️⃣ Video Demos
 
-    📌 실제 inference 동작 영상을 이 섹션에 추가하면 더욱 완성도 있는 포트폴리오가 됩니다.
+![Demo GIF](assets/smolvla_test29.gif)
+
+![Demo GIF](assets/smolvla_test28.gif)
 
 예)
 
