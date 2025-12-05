@@ -69,6 +69,12 @@
 
 ## WanDB 학습 로그
 
+### test29
+![Train test_29](assets/train_test29.png)
+
+### test28
+![Train test_28](assets/train_test28.png)
+
 ---
 
 # Training & Inference Process
