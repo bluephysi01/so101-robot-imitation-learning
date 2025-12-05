@@ -67,7 +67,7 @@
 | act_test26 | test_26 | ACT | 3750 | 8 | 100000 | 212 |
 | diffusion_test26 | test_26 | Diffusion | 3750 | 8 | 50000 | 106 |
 
-## WanDB 학습 로그
+## Weights & Biases 학습 로그
 
 ### test29
 ![Train test_29](assets/train_test29.png)
